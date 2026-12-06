@@ -41,3 +41,5 @@ echo ""
 echo "Installation completed successfully!"
 echo "Activate environment using:"
 echo "source /opt/ansible-venv/bin/activate"
+
+source /opt/ansible-venv/bin/activate
